@@ -10,6 +10,8 @@ Programm für den Mac: durchsucht DEVONthink-Datenbanken nach Inhalt und Bedeutu
 
 
 
+![DT Suche](docs/img/app.png)
+
 ## Support
 
 [Frage stellen](https://github.com/dressler-apps/DTSuche/discussions/new?category=q-a) · [Fehler melden](https://github.com/dressler-apps/DTSuche/issues/new?template=1-bug.yml) · [Wunsch äußern](https://github.com/dressler-apps/DTSuche/issues/new?template=2-feature.yml)
