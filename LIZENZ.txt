@@ -1,0 +1,29 @@
+DT Suche – Lizenz
+
+Copyright (c) 2026 dressler-apps. Alle Rechte vorbehalten.
+https://dressler-apps.github.io/DTSuche/
+
+DT Suche wird kostenlos zur Verfügung gestellt.
+
+Erlaubt ist:
+  - die Nutzung, privat wie beruflich, auf beliebig vielen eigenen Rechnern;
+  - die Weitergabe an andere, sofern sie kostenlos und unverändert erfolgt
+    (vollständiges Programmpaket).
+
+Nicht erlaubt ist:
+  - DT Suche zu verkaufen, zu vermieten oder gegen Entgelt weiterzugeben;
+  - das Programm zu verändern, zu dekompilieren oder zurückzuentwickeln, soweit
+    das Gesetz oder die Lizenzen der Fremdbestandteile dies nicht gestatten.
+
+Haftung
+DT Suche wird unentgeltlich überlassen. Gehaftet wird nur für Vorsatz und grobe
+Fahrlässigkeit, nach dem Produkthaftungsgesetz sowie bei Verletzung von Leben,
+Körper oder Gesundheit. Eine darüber hinausgehende Gewährleistung oder Haftung,
+insbesondere für Datenverlust, besteht nicht.
+
+Datenschutz
+DT Suche hat kein Konto und keine Statistik und überträgt nichts ins Internet. Texte werden nur an Ollama auf demselben Mac gegeben.
+
+Software anderer Hersteller
+Bestandteile anderer Hersteller stehen unter ihren eigenen Lizenzen
+(THIRD-PARTY-LICENSES.txt). Diese gehen den Regelungen oben vor.
