@@ -156,7 +156,7 @@ NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ==============================================================================
-fastapi 0.170.2  MIT
+fastapi 0.170.3  MIT
 ==============================================================================
 The MIT License (MIT)
 

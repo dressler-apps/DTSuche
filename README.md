@@ -2,7 +2,7 @@
 
 Programm für den Mac: durchsucht DEVONthink-Datenbanken nach Inhalt und Bedeutung, mit Filtern, sortierbarer Tabelle und Vorschau.
 
-## Download – Version 1.0 vom 29.12.2026
+## Download – Version 1.1 vom 29.12.2026
 
 **[⬇ DTSuche-Mac.zip](https://github.com/dressler-apps/DTSuche/releases/latest/download/DTSuche-Mac.zip)** – Mac mit Apple-Chip, DEVONthink und Ollama mit dem Modell bge-m3
 
